@@ -1,0 +1,7 @@
+When using GenAI, we started off with using the AI to familiarize ourselves with Android Studios, such as its general layout, which format is best and the general code structure of the Studio so we can better understand how the tool works. We continued on to ask how much of our old code is going to be used, places in where it should be omitted and how much should be edited to understand what to ask the AI and how to continue. Following this question we asked for edits for each of the pre-existing classes in which we followed and edited as needed. After all the code was done, we asked for the xml layouts in which we simply copy and pasted. After the first edits and xml prompts, we ran the new code back into the AI, asking for what we missed and subsequently fixed/added. After everything was done, we ran the code once more into the AI so it could structure all the code into its proper folders and zipped up so that it can be uploaded into GitHub so that the final product can be tested by both of us. We kept getting multiple errors so we kept running the code again and again until we arrived upon a workable build that we were both satisfied with.
+
+
+
+Our main issues throughout this homework assignment was the fixing of the gradle scripts, as it refused to work on our end and took us around 2-3 hours of troubleshooting to fix. 
+
+After all was done, we used the GenAI to fix up some UI issues and made sure everything was working by testing the app ourselves. 
